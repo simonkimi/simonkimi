@@ -7,4 +7,4 @@ image:https://img.shields.io/badge/-Vue.js-4FC08D?logo=vuedotjs&logoColor=000[]
 image:https://img.shields.io/badge/-Python-3776AB?logo=Python&logoColor=fff[]
 image:https://img.shields.io/badge/-Go-00ADD8?logo=Go&logoColor=fff[]
 
-image::profile/top-langs-858fc26c4ba341408937d9a57a898037.svg[常用语言]
+image::profile/top-langs-ded206c20c664cc5b59c825fc1375916.svg[常用语言]
